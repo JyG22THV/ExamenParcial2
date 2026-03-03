@@ -3,90 +3,83 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>COTREP - Transportes del Valle</title>
+    <title>COTREP - Sistema de Control de Transportes</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <header>
-        <div class="header-content">
-            <div class="logo-area">
-                <div class="logo-icon">🚌</div>
-                <div class="logo-text">
-                    <h1>COTREP</h1>
-                    <span>Transportes del Valle de México</span>
-                </div>
-            </div>
-            <div class="header-tagline">Conectando destinos desde 1998</div>
-        </div>
-        <nav>
-            <ul>
-                <li><a href="index.html" class="active">Inicio</a></li>
-                <li><a href="registro_autobus.html">Registrar Autobús</a></li>
-                <li><a href="viajes.html">Viajes</a></li>
-            </ul>
-        </nav>
-    </header>
 
-    <main>
+<header>
+    <div class="header-top">
+        <a class="logo" href="#" onclick="showPage('inicio'); return false;">
+            <div class="logo-icon">🚌</div>
+            <div class="logo-txt">
+                <h1>COTREP</h1>
+                <span>Transportes del Valle de México</span>
+            </div>
+        </a>
+        <div class="tagline">Conectando destinos desde 1998</div>
+    </div>
+    <nav>
+        <ul>
+            <li><button id="nav-inicio" class="active" onclick="showPage('inicio')">Inicio</button></li>
+            <li><button id="nav-registro" onclick="showPage('registro')">Registrar Autobús</button></li>
+            <li><button id="nav-viajes" onclick="showPage('viajes')">Viajes</button></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+
+    <!-- ═══════════════════ PÁGINA: INICIO ═══════════════════ -->
+    <section id="page-inicio" class="page active">
+
         <section class="hero">
-            <div class="hero-content">
+            <div>
                 <h2>Sistema de Control de Transportes</h2>
                 <p>Plataforma integral para la gestión de autobuses, conductores, rutas y viajes de COTREP México.</p>
-                <div class="hero-buttons">
-                    <a href="registro_autobus.html" class="btn-primary">Registrar Autobús</a>
-                    <a href="viajes.html" class="btn-secondary">Ver Viajes</a>
+                <div class="hero-btns">
+                    <button class="btn btn-w" onclick="showPage('registro')">Registrar Autobús</button>
+                    <button class="btn btn-o" onclick="showPage('viajes')">Ver Viajes</button>
                 </div>
             </div>
         </section>
 
         <section class="stats">
-            <div class="stat-card">
-                <div class="stat-number">50</div>
-                <div class="stat-label">Autobuses</div>
-            </div>
-            <div class="stat-card">
-                <div class="stat-number">50</div>
-                <div class="stat-label">Conductores</div>
-            </div>
-            <div class="stat-card">
-                <div class="stat-number">3</div>
-                <div class="stat-label">Rutas</div>
-            </div>
-            <div class="stat-card">
-                <div class="stat-number">5</div>
-                <div class="stat-label">Viajes</div>
-            </div>
+            <div class="stat"><div class="stat-n">50</div><div class="stat-l">Autobuses</div></div>
+            <div class="stat"><div class="stat-n">50</div><div class="stat-l">Conductores</div></div>
+            <div class="stat"><div class="stat-n">3</div><div class="stat-l">Rutas</div></div>
+            <div class="stat"><div class="stat-n">5</div><div class="stat-l">Viajes</div></div>
         </section>
 
-        <section class="info-general">
-            <h2>Información General</h2>
+        <section>
+            <p class="sec-title">Información General</p>
             <div class="info-grid">
                 <div class="info-card">
-                    <div class="info-icon">🚌</div>
+                    <div class="ic">🚌</div>
                     <h3>Flota de Autobuses</h3>
                     <p>Contamos con una moderna flota de autobuses de las mejores marcas: Mercedes-Benz, Volvo y Scania, con capacidad para hasta 54 pasajeros por unidad.</p>
                 </div>
                 <div class="info-card">
-                    <div class="info-icon">👨‍✈️</div>
+                    <div class="ic">👨‍✈️</div>
                     <h3>Conductores Certificados</h3>
                     <p>Todos nuestros conductores cuentan con licencia federal vigente, amplia experiencia y capacitación continua en seguridad vial.</p>
                 </div>
                 <div class="info-card">
-                    <div class="info-icon">🗺️</div>
+                    <div class="ic">🗺️</div>
                     <h3>Rutas Principales</h3>
                     <p>Operamos rutas estratégicas entre las principales ciudades de México: Ciudad de México, Guadalajara y Monterrey, cubriendo más de 900 km.</p>
                 </div>
             </div>
         </section>
 
-        <section class="rutas-destacadas">
-            <h2>Rutas Disponibles</h2>
+        <section>
+            <p class="sec-title">Rutas Disponibles</p>
             <div class="rutas-grid">
                 <div class="ruta-card">
                     <div class="ruta-tramo">
-                        <span class="ciudad-origen">Ciudad de México</span>
-                        <span class="flecha">→</span>
-                        <span class="ciudad-destino">Guadalajara</span>
+                        <span class="r-orig">Ciudad de México</span>
+                        <span class="r-arr">→</span>
+                        <span class="r-dest">Guadalajara</span>
                     </div>
                     <div class="ruta-info">
                         <span>📏 540 km</span>
@@ -96,9 +89,9 @@
                 </div>
                 <div class="ruta-card">
                     <div class="ruta-tramo">
-                        <span class="ciudad-origen">Ciudad de México</span>
-                        <span class="flecha">→</span>
-                        <span class="ciudad-destino">Monterrey</span>
+                        <span class="r-orig">Ciudad de México</span>
+                        <span class="r-arr">→</span>
+                        <span class="r-dest">Monterrey</span>
                     </div>
                     <div class="ruta-info">
                         <span>📏 920 km</span>
@@ -108,9 +101,9 @@
                 </div>
                 <div class="ruta-card">
                     <div class="ruta-tramo">
-                        <span class="ciudad-origen">Guadalajara</span>
-                        <span class="flecha">→</span>
-                        <span class="ciudad-destino">Monterrey</span>
+                        <span class="r-orig">Guadalajara</span>
+                        <span class="r-arr">→</span>
+                        <span class="r-dest">Monterrey</span>
                     </div>
                     <div class="ruta-info">
                         <span>📏 730 km</span>
@@ -120,30 +113,225 @@
                 </div>
             </div>
         </section>
-    </main>
 
-    <footer>
-        <div class="footer-content">
-            <div class="footer-section">
-                <h4>COTREP México</h4>
-                <p>Transportes del Valle de México S.A. de C.V.</p>
-                <p>RFC: TVM980315AB3</p>
-            </div>
-            <div class="footer-section">
-                <h4>Contacto</h4>
-                <p>📞 800-COTREP-1</p>
-                <p>📧 contacto@cotrep.com.mx</p>
-                <p>📍 Av. Central 1200, CDMX</p>
-            </div>
-            <div class="footer-section">
-                <h4>Horarios</h4>
-                <p>Lunes a Domingo</p>
-                <p>06:00 – 22:00 hrs</p>
-            </div>
+    </section>
+    <!-- ═══════════════════ FIN INICIO ═══════════════════ -->
+
+
+    <!-- ═══════════════════ PÁGINA: REGISTRO ═══════════════════ -->
+    <section id="page-registro" class="page">
+
+        <div class="page-head">
+            <h2>Registro de Autobús</h2>
+            <p>Complete todos los campos obligatorios para agregar una nueva unidad a la flota.</p>
         </div>
-        <div class="footer-bottom">
-            <p>© 2025 COTREP - Transportes del Valle de México. Todos los derechos reservados.</p>
+
+        <div class="form-card">
+            <div id="msg-ok" class="msg-ok">✅ Autobús registrado exitosamente en el sistema COTREP.</div>
+
+            <form id="form-autobus" novalidate>
+                <div class="form-grid">
+
+                    <div class="fg">
+                        <label for="placa">Placa <span class="req">*</span></label>
+                        <input
+                            type="text"
+                            id="placa"
+                            name="placa"
+                            placeholder="Ej: ABC-123"
+                            pattern="[A-Z]{3}-[0-9]{3}"
+                            maxlength="7"
+                            required
+                        >
+                        <span class="hint">Formato: ABC-123 (3 letras mayúsculas, guion, 3 números)</span>
+                    </div>
+
+                    <div class="fg">
+                        <label for="marca">Marca <span class="req">*</span></label>
+                        <input type="text" id="marca" name="marca" placeholder="Ej: Mercedes-Benz" required>
+                    </div>
+
+                    <div class="fg">
+                        <label for="modelo">Modelo <span class="req">*</span></label>
+                        <input type="text" id="modelo" name="modelo" placeholder="Ej: Tourismo" required>
+                    </div>
+
+                    <div class="fg">
+                        <label for="anio">Año de fabricación <span class="req">*</span></label>
+                        <input type="number" id="anio" name="anio" placeholder="Ej: 2022" min="2000" max="2025" required>
+                    </div>
+
+                    <div class="fg">
+                        <label for="capacidad">Capacidad (pasajeros) <span class="req">*</span></label>
+                        <input type="number" id="capacidad" name="capacidad" placeholder="Ej: 50" min="10" max="80" required>
+                    </div>
+
+                    <div class="fg">
+                        <label for="tipo">Tipo de servicio <span class="req">*</span></label>
+                        <select id="tipo" name="tipo" required>
+                            <option value="">— Seleccione un tipo —</option>
+                            <option value="Economico">Económico</option>
+                            <option value="Primera clase">Primera clase</option>
+                            <option value="Ejecutivo">Ejecutivo</option>
+                            <option value="Lujo">Lujo</option>
+                        </select>
+                    </div>
+
+                    <div class="fg">
+                        <label for="fecha_revision">Fecha última revisión <span class="req">*</span></label>
+                        <input type="date" id="fecha_revision" name="fecha_revision" required>
+                    </div>
+
+                    <div class="fg">
+                        <label for="estado">Estado <span class="req">*</span></label>
+                        <select id="estado" name="estado" required>
+                            <option value="">— Seleccione estado —</option>
+                            <option value="Activo">Activo</option>
+                            <option value="Mantenimiento">En mantenimiento</option>
+                            <option value="Inactivo">Inactivo</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" class="btn-sub">💾 Registrar Autobús</button>
+                    <button type="reset" class="btn-rst">🗑️ Limpiar campos</button>
+                </div>
+            </form>
         </div>
-    </footer>
+
+    </section>
+    <!-- ═══════════════════ FIN REGISTRO ═══════════════════ -->
+
+
+    <!-- ═══════════════════ PÁGINA: VIAJES ═══════════════════ -->
+    <section id="page-viajes" class="page">
+
+        <div class="page-head">
+            <h2>Registro de Viajes</h2>
+            <p>Listado de todos los viajes registrados en el sistema COTREP.</p>
+        </div>
+
+        <div class="table-wrap">
+            <div class="table-hdr">
+                <h3>Viajes Registrados</h3>
+                <span class="badge">5 viajes</span>
+            </div>
+            <table>
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>Ruta</th>
+                        <th>Origen → Destino</th>
+                        <th>Conductor</th>
+                        <th>Fecha</th>
+                        <th>Hora</th>
+                        <th>Precio</th>
+                        <th>Estado</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>CDMX – Guadalajara</td>
+                        <td>Ciudad de México → Guadalajara</td>
+                        <td>Carlos Martinez Lopez</td>
+                        <td>10/02/2025</td>
+                        <td>08:00</td>
+                        <td class="precio">$550.00</td>
+                        <td><span class="est est-c">Completado</span></td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>CDMX – Monterrey</td>
+                        <td>Ciudad de México → Monterrey</td>
+                        <td>Juan Garcia Hernandez</td>
+                        <td>15/02/2025</td>
+                        <td>07:30</td>
+                        <td class="precio">$920.00</td>
+                        <td><span class="est est-c">Completado</span></td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>Guadalajara – Monterrey</td>
+                        <td>Guadalajara → Monterrey</td>
+                        <td>Pedro Rodriguez Sanchez</td>
+                        <td>20/02/2025</td>
+                        <td>09:00</td>
+                        <td class="precio">$780.00</td>
+                        <td><span class="est est-c">Completado</span></td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td>CDMX – Guadalajara</td>
+                        <td>Ciudad de México → Guadalajara</td>
+                        <td>Luis Fernandez Gomez</td>
+                        <td>01/03/2025</td>
+                        <td>06:00</td>
+                        <td class="precio">$550.00</td>
+                        <td><span class="est est-c">Completado</span></td>
+                    </tr>
+                    <tr>
+                        <td>5</td>
+                        <td>CDMX – Monterrey</td>
+                        <td>Ciudad de México → Monterrey</td>
+                        <td>Miguel Torres Diaz</td>
+                        <td>10/03/2025</td>
+                        <td>10:00</td>
+                        <td class="precio">$920.00</td>
+                        <td><span class="est est-p">Programado</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+    </section>
+    <!-- ═══════════════════ FIN VIAJES ═══════════════════ -->
+
+</main>
+
+<footer>
+    <div class="footer-grid">
+        <div class="footer-sec">
+            <h4>COTREP México</h4>
+            <p>Transportes del Valle de México S.A. de C.V.</p>
+            <p>RFC: TVM980315AB3</p>
+        </div>
+        <div class="footer-sec">
+            <h4>Contacto</h4>
+            <p>📞 800-COTREP-1</p>
+            <p>📧 contacto@cotrep.com.mx</p>
+            <p>📍 Av. Central 1200, CDMX</p>
+        </div>
+        <div class="footer-sec">
+            <h4>Horarios</h4>
+            <p>Lunes a Domingo</p>
+            <p>06:00 – 22:00 hrs</p>
+        </div>
+    </div>
+    <div class="footer-bot">© 2025 COTREP - Transportes del Valle de México. Todos los derechos reservados.</div>
+</footer>
+
+<script>
+    function showPage(id) {
+        document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+        document.querySelectorAll('nav button').forEach(b => b.classList.remove('active'));
+        document.getElementById('page-' + id).classList.add('active');
+        document.getElementById('nav-' + id).classList.add('active');
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    document.getElementById('form-autobus').addEventListener('submit', function(e) {
+        e.preventDefault();
+        if (!e.target.checkValidity()) { e.target.reportValidity(); return; }
+        const msg = document.getElementById('msg-ok');
+        msg.style.display = 'block';
+        e.target.reset();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+        setTimeout(() => { msg.style.display = 'none'; }, 5000);
+    });
+</script>
+
 </body>
 </html>
